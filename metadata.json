@@ -1,0 +1,6 @@
+{
+  "name": "NIVORA — The World of Possibilities",
+  "description": "An intelligent Indian government scheme discovery, eligibility matching, document guidance, and multilingual AI companion platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
